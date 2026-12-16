@@ -1,1 +1,9 @@
-Test
+V2 | Latest
+[+] Added Remote GitHub Changelog sync
+[+] Added Per-Player VC Mute & Hide Avatar
+[+] Added Favorite Emotes & Streamer Mode
+[~] Fixed Sync Emote delay buffer
+[-] Removed Target HUD
+
+V1 | Initial
+[+] Added VC Bypasser V1 & V2
