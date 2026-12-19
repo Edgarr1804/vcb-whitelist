@@ -1,5 +1,6 @@
 V2 | Latest
 [~] Fixed Voice Bypasser Roblox Voice API - applies to V2
+[~] Fixed Voice Radar on some games - applies to V2
 [~] Renamed hub to EdgarUniversal V2 with refined side rail header
 [-] Removed floating Target HUD overlay for a cleaner screen
 [+] Added Fakelag, Superfly, Hat Fly, Movement & Gamepass Logger
