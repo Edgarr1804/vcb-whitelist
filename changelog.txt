@@ -1,12 +1,13 @@
 V2 | Latest
+[~] Fixed Voice Bypasser Roblox Voice API - applies to V2
+[~] Renamed hub to EdgarUniversal V2 with refined side rail header
+[-] Removed floating Target HUD overlay for a cleaner screen
 [+] Added Fakelag, Superfly, Hat Fly, Movement & Gamepass Logger
 [+] Added Remote GitHub Changelog sync with auto Last Updated timestamp
 [+] Added Per-Player VC Mute & Hide Avatar in Players tab
 [+] Added Favorite Emotes (star & filter) in Library and Marketplace
 [+] Added Streamer Mode (Name Spoofer + Verified Badge) in Settings
 [+] Added in-place Sync Emote (0-5s Delay), Walk Follow, Stalk, Orbit & Ride actions
-[~] Renamed hub to EdgarUniversal V2 with refined side rail header
-[-] Removed floating Target HUD overlay for a cleaner screen
 
 V1 | Initial
 [+] Added VC Bypasser V1 & V2 with Dynamic Island Speaker Radar
