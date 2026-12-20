@@ -1,14 +1,19 @@
-V2 | Latest
-[~] Fixed Voice Bypasser Roblox Voice API - applies to V2
-[~] Fixed Voice Radar on some games - applies to V2
-[~] Renamed hub to EdgarUniversal V2 with refined side rail header
-[-] Removed floating Target HUD overlay for a cleaner screen
+V2.1 | Latest
+[+] Added Resync Mic button in Bypass tab to re-bind microphone stream without rejoining
+[~] Fixed VC Bypass mic desync by waiting for VoiceChatState.Joined with PublishPause pulse
+[~] Fixed Bypass V2 microphone detection on Audio API games via AudioDeviceInput sync
+[~] Fixed Speaker Radar on Legacy VC games (ParticipantsStateChanged userId parsing & FoundationImages mic bubble support)
+[~] Improved Speaker Radar with anti-flicker hysteresis, smooth island transitions, and voice-reactive bar/glow
+
+V2 | Major
 [+] Added Fakelag, Superfly, Hat Fly, Movement & Gamepass Logger
 [+] Added Remote GitHub Changelog sync with auto Last Updated timestamp
 [+] Added Per-Player VC Mute & Hide Avatar in Players tab
 [+] Added Favorite Emotes (star & filter) in Library and Marketplace
 [+] Added Streamer Mode (Name Spoofer + Verified Badge) in Settings
 [+] Added in-place Sync Emote (0-5s Delay), Walk Follow, Stalk, Orbit & Ride actions
+[~] Renamed hub to EdgarUniversal V2 with refined side rail header
+[-] Removed floating Target HUD overlay for a cleaner screen
 
 V1 | Initial
 [+] Added VC Bypasser V1 & V2 with Dynamic Island Speaker Radar
