@@ -1,11 +1,18 @@
-V2.1 | Latest
+V2.2 | Latest
+[+] Redesigned Speaker Radar card with live dot, Bypass mode pill, LIVE timer, @username, avatar ring glow, and 5-bar waveform
+[+] Added RADAR_THEME, BLUE_GREEN_SEQ, and addBlueGreenGradient helper for full-width gradient level bar
+[~] Boosted Blue, Cyan, and Emerald accent contrast across ACCENT_THEMES, GLASS, accentWash, and accentGlow
+[~] Resized Speaker Radar card (320x104, active 356x104) and realigned collapsed pill mic/expand controls
+[-] Removed -- ==== section divider lines across the script
+
+V2.1 
 [+] Added Resync Mic button in Bypass tab to re-bind microphone stream without rejoining
 [~] Fixed VC Bypass mic desync by waiting for VoiceChatState.Joined with PublishPause pulse
 [~] Fixed Bypass V2 microphone detection on Audio API games via AudioDeviceInput sync
 [~] Fixed Speaker Radar on Legacy VC games (ParticipantsStateChanged userId parsing & FoundationImages mic bubble support)
 [~] Improved Speaker Radar with anti-flicker hysteresis, smooth island transitions, and voice-reactive bar/glow
 
-V2 | Major
+V2 
 [+] Added Fakelag, Superfly, Hat Fly, Movement & Gamepass Logger
 [+] Added Remote GitHub Changelog sync with auto Last Updated timestamp
 [+] Added Per-Player VC Mute & Hide Avatar in Players tab
