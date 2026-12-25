@@ -1,4 +1,17 @@
-V2.2 | Latest
+V3 | Latest
+[+] Added Speaker Radar dropdown with live/recent nearby speakers list, per-player Mute/Unmute, and Mute All
+[+] Added Freecam + TP to Camera, Walk on Walls, Invisible, Airwalk, and Flashback in Misc -> Movement
+[+] Added Click TP (F / Ctrl+Click), Per-Place Waypoints, Dash (X), Glide (Space), and Sprint (Shift)
+[+] Added Spin Fling, Helicopter Fly, Hover Name cursor pill, and Camera & Visuals (FOV Lock, Scope Z, Max Zoom, Cinematic, Fix Cam)
+[+] Added Jumpscare, Attach Weld, Carpet, and Annoy in Players -> Actions
+[+] Added FPS Cap (60/120/240/Uncapped), configurable Hub Keybind (RightShift), and Unsaved Config indicator in Settings
+[+] Added Smooth Pose Blend (Smooth / Snappy / Floaty / Off) in Players -> Sync & Offset
+[~] Fixed Mimic 1:1 and Sync Emote delay with Auto-Lead, Pair 0ms packet-drop guard, and tighter PLL track snapping
+[~] Overhauled dark visionOS UI with full live Accent Themes (sidebar, sliding toggles, window tint & rim), bento Bypass card, and clean dark-glass Speaker Radar & Dynamic Island
+[~] Improved stability and performance with shared BasePart cache, event-driven Hide Avatar, in-place Players/Emotes list reuse, and full config auto-load persistence
+[-] Removed neon rainbow gradients and heavy per-frame GetDescendants() scans across noclip and radar
+
+V2.2 
 [+] Redesigned Speaker Radar card with live dot, Bypass mode pill, LIVE timer, @username, avatar ring glow, and 5-bar waveform
 [+] Added RADAR_THEME, BLUE_GREEN_SEQ, and addBlueGreenGradient helper for full-width gradient level bar
 [~] Boosted Blue, Cyan, and Emerald accent contrast across ACCENT_THEMES, GLASS, accentWash, and accentGlow
