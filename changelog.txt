@@ -1,4 +1,16 @@
-V3 | Latest
+V3.1 | Latest
+[+] Added Spotlight Command Bar (Ctrl+K) with live autocomplete for toggles, WalkSpeed/JumpPower/FOV, and player commands
+[+] Added Custom Feature Keybinds modal in Settings (Freecam, Invisible, Noclip, Airwalk, Flashback, Rewind, Quick Emotes)
+[+] Added Config Profiles (Default, Hangout, Obby, Streaming) for one-click full setup switching
+[+] Added Expanded Accent Themes (Violet, Amber, Silver) and live Custom #HEX Accent color input in Settings
+[+] Added Quick Emote Bar (G + 1-6 hotkeys) for instant access to starred favorite emotes
+[+] Added Saved Games & Job ID Bookmarks (Session ★ Save + Servers ★ Saved modal) and Auto-Rejoin on disconnect
+[+] Added Copy Avatar / Restore Avatar, Player Watchlist (30m proximity + join/leave alerts), and live speaking dot + distance on Players rows
+[+] Added Rewind (Hold R), Anti-Sit & Force Shift-Lock, Show Invisible Walls, and Mini Chat Logger (search + click-to-copy)
+[+] Added UI Sound Volume control (Low / Med / High) next to UI Sounds in Settings
+[~] Promoted hub branding to EdgarUniversal V3.1 with isolated closure modules for clean Luau register headroom
+
+V3 
 [+] Added tactile UI Sound Engine (button clicks, tab taps, HWID verify chime, notification pops) with UI Sounds toggle in Settings
 [+] Added Speaker Radar dropdown with live/recent nearby speakers list, per-player Mute/Unmute, and Mute All
 [+] Added Freecam + TP to Camera, Walk on Walls, Invisible, Airwalk, and Flashback in Misc -> Movement
